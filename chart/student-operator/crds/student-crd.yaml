@@ -1,9 +1,9 @@
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
-  name: students.joindevops.com     # <plural>.<group>
+  name: students.satyaaruna.com     # <plural>.<group>
 spec:
-  group: joindevops.com
+  group: satyaaruna.com
   scope: Cluster
   names:
     plural: students
