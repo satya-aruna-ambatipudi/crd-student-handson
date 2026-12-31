@@ -3,7 +3,7 @@ kind: ClusterRole
 metadata:
   name: {{ .Release.Name }}
 rules:
-  - apiGroups: [joindevops.com]
+  - apiGroups: [satyaaruna.com]
     resources: [students, students/status]
     verbs: [get, list, patch]
   - apiGroups: [""]
