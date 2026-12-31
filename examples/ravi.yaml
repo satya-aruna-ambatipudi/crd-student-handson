@@ -1,4 +1,4 @@
-apiVersion: joindevops.com/v1
+apiVersion: satyaaruna.com/v1
 kind: Student
 metadata:
   name: ravi
